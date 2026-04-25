@@ -1,5 +1,6 @@
 # Awesome Kubernetes
 A curated list with links to interesting articles and blog posts and tools
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 ## Gitops
 ### Articles/blog posts
